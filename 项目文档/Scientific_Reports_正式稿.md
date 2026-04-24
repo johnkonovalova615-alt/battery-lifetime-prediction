@@ -153,11 +153,11 @@ The analysis was implemented in Python. The environment used numpy 2.4.4, pandas
 
 ## Data availability
 
-The raw battery ageing datasets analysed in this study are public datasets associated with previously published early battery lifetime prediction and fast-charging studies [1,2]. The processed feature tables, model predictions, validation summaries, supplementary tables and figure-source results generated in this study are available in the [REPOSITORY_NAME] repository, [DATA_REPOSITORY_URL_OR_DOI]. If redistribution of raw third-party data is restricted by the original providers, the repository provides rebuild instructions and scripts for regenerating the processed feature tables from the original public sources.
+The raw battery ageing datasets analysed in this study are public datasets associated with previously published early battery lifetime prediction and fast-charging studies [1,2]. The processed feature tables, model predictions, validation summaries, supplementary tables and figure-source results generated in this study are available in the public GitHub repository for this project: https://github.com/johnkonovalova615-alt/battery-lifetime-prediction. If redistribution of raw third-party data is restricted by the original providers, the repository provides rebuild instructions and scripts for regenerating the processed feature tables from the original public sources.
 
 ## Code availability
 
-The code used for feature extraction, model training, cross-dataset validation, leave-one-protocol-out testing, early-window analysis, deployment-profile export and regression testing is available at [CODE_REPOSITORY_URL]. The archived release associated with this manuscript is available at [CODE_ARCHIVE_DOI]. The repository includes the Python environment specification, the strict rebuild entrypoint, result-generation scripts, deployment artifacts and minimal regression tests.
+The code used for feature extraction, model training, cross-dataset validation, leave-one-protocol-out testing, early-window analysis, deployment-profile export and regression testing is available at https://github.com/johnkonovalova615-alt/battery-lifetime-prediction. A DOI-backed archived release will be created for the submission snapshot before manuscript submission. The repository includes the Python environment specification, the strict rebuild entrypoint, result-generation scripts, deployment artifacts and minimal regression tests.
 
 ## References
 

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this project, please cite the software metadata below. Replace placeholder repository and DOI fields before public release."
+message: "If you use this project, please cite the software metadata below."
 title: "Battery Lifetime Prediction Under Dataset and Protocol Shifts"
 type: software
 authors:
@@ -17,5 +17,5 @@ keywords:
   - machine learning
   - cross-dataset generalization
   - protocol holdout
-repository-code: "https://github.com/<OWNER>/<REPOSITORY>"
-url: "https://github.com/<OWNER>/<REPOSITORY>"
+repository-code: "https://github.com/johnkonovalova615-alt/battery-lifetime-prediction"
+url: "https://github.com/johnkonovalova615-alt/battery-lifetime-prediction"
