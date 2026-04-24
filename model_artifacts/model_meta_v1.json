@@ -1,0 +1,31 @@
+{
+  "model_name": "VotingRegressor (SVR × 3 + NuSVR + ExtraTrees)",
+  "phase": "Phase 3 — Battery Life Prediction",
+  "dataset": "Severson 2019 (FastCharge), 138 batteries",
+  "features": [
+    "M01_dQ_100_10",
+    "M03_EE_slope",
+    "M07_EE_mean",
+    "U01_dq_var_100_2",
+    "U02_dq_min_100_2",
+    "U03_dq_skew",
+    "U04_dq_var_100_10",
+    "U05_dq_min_100_10"
+  ],
+  "feature_labels": {
+    "M01_dQ_100_10": "ΔQ₁₀₀₋₁₀ (放电容量退化量)",
+    "M03_EE_slope": "EE_slope (能量效率退化斜率)",
+    "M07_EE_mean": "EE_mean (前期平均能量效率)",
+    "U01_dq_var_100_2": "ΔQ-Var₁₀₀₋₂ (方差·早期)",
+    "U02_dq_min_100_2": "ΔQ-Min₁₀₀₋₂ (最小值·早期)",
+    "U03_dq_skew": "ΔQ-Skew (曲线偏度)",
+    "U04_dq_var_100_10": "ΔQ-Var₁₀₀₋₁₀ (方差·中期)",
+    "U05_dq_min_100_10": "ΔQ-Min₁₀₀₋₁₀ (最小值·中期)"
+  },
+  "target": "log10(cycle_life)",
+  "cv_r2_shuffle5fold": 0.8589,
+  "cv_mape_percent": 10.21,
+  "train_r2_full": 0.952,
+  "created_at": "2026-04-24T15:12:20.437389",
+  "scikit_learn": "1.8.0"
+}

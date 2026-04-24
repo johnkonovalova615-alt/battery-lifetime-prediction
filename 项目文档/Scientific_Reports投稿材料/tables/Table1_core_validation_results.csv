@@ -1,0 +1,9 @@
+﻿validation_setting,split,best_model_feature,primary_r2,mape_percent,metric_note
+Within-dataset prediction,FastCharge five-fold CV,"Voting Ensemble, 8 features",0.8589,10.21,R2
+Upper-bound exploration,FastCharge stratified five-fold CV,"Voting Ensemble, 8 features",0.8964,,R2
+Public-feature source validation,FastCharge five-fold CV,"Phase2 Voting, top8",0.8611,10.17,R2(log10)
+Cross-dataset transfer,FastCharge to Severson,"Random Forest, ee12",0.885,10.26,R2(log10)
+Bidirectional transfer,FastCharge <-> Severson,"Random Forest, top8",0.8583,11.04,Mean R2(log10)
+Protocol holdout,Leave-one-protocol-out,"Phase2 Voting, ee12",0.8512,9.75,R2(log10)
+Deployment 80 cycles,Protocol-by-window holdout,"ExtraTrees, full18",0.8285,11.79,R2(log10)
+Deployment 100 cycles,Protocol-by-window holdout,"ExtraTrees, top12",0.8321,11.49,R2(log10)

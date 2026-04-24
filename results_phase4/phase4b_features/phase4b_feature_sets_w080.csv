@@ -1,0 +1,4 @@
+window_end_cycle,feature_set_name,feature_count,feature_list
+80,full18,18,"F01_qd_delta_end_2, F02_qd_slope_prefix, F03_ee_slope_prefix, F04_ir_slope_prefix, F05_chgtime_slope_prefix, F06_ir_mean_prefix, F07_ee_mean_prefix, F08_tmax_var_prefix, F09_qc_slope_prefix, F10_tavg_mean_prefix, F11_dq_var_end_2, F12_dq_min_end_2, F13_dq_skew_end_2, F14_dq_mean_end_2, F15_dq_var_end_mid, F16_dq_min_end_mid, F17_dq_skew_end_mid, F18_dq_mean_end_mid"
+80,top8,8,"F03_ee_slope_prefix, F07_ee_mean_prefix, F02_qd_slope_prefix, F01_qd_delta_end_2, F09_qc_slope_prefix, F05_chgtime_slope_prefix, F04_ir_slope_prefix, F08_tmax_var_prefix"
+80,top12,12,"F03_ee_slope_prefix, F07_ee_mean_prefix, F02_qd_slope_prefix, F01_qd_delta_end_2, F09_qc_slope_prefix, F05_chgtime_slope_prefix, F04_ir_slope_prefix, F08_tmax_var_prefix, F06_ir_mean_prefix, F10_tavg_mean_prefix, F11_dq_var_end_2, F12_dq_min_end_2"

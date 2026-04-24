@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and OS files
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# Local logs and temp outputs
+*.log
+*.tmp
+*.temp
+run_log.txt
+fast_run.log
+test.txt
+
+# Local work dirs
+scratch/
+tmp/
+release_bundle/
+
+# Raw third-party data (do not redistribute by default)
+FastCharge (1)/
+data-driven-prediction-of-battery-cycle-life-before-capacity-degradation-master/
+
+# Notebook and local cache artifacts
+.ipynb_checkpoints/
+
+# PowerPoint / Office temp files
+~$*.pptx
+~$*.docx
+
+# Streamlit local secrets
+.streamlit/secrets.toml

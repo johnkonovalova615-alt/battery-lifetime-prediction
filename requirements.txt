@@ -1,0 +1,17 @@
+# Runtime environment pinned after the 2026-04-21 strict rebuild.
+# Recommended Python: 3.13.12
+#
+# The deployed joblib/pickle model artifacts were regenerated with:
+# scikit-learn==1.8.0 and joblib==1.5.3.
+# Keep these versions aligned to avoid model-loading compatibility issues.
+
+numpy==2.4.4
+pandas==3.0.2
+matplotlib==3.10.8
+scipy==1.17.1
+scikit-learn==1.8.0
+xgboost==3.2.0
+shap==0.51.0
+streamlit==1.56.0
+joblib==1.5.3
+seaborn==0.13.2

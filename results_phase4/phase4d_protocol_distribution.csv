@@ -1,0 +1,70 @@
+protocol_family,sample_count,cycle_life_mean,cycle_life_median,battery_list
+4_8C_80per_4_8C,13,1295.5384615384614,1391.0,"FastCharge_000009_CH4_structure, FastCharge_000009_CH7_structure, FastCharge_000009_CH8_structure, FastCharge_000017_CH17_structure, FastCharge_000017_CH1_structure, FastCharge_000017_CH25_structure, FastCharge_000017_CH33_structure, FastCharge_000017_CH41_structure, FastCharge_000017_CH46_structure, FastCharge_000017_CH6_structure, FastCharge_000017_CH9_structure, FastCharge_000029_CH10_structure, FastCharge_000029_CH9_structure"
+5_3C_54per_4C,8,1075.375,1052.0,"FastCharge_000006_CH11_structure, FastCharge_000006_CH19_structure, FastCharge_000006_CH27_structure, FastCharge_000006_CH35_structure, FastCharge_000006_CH3_structure, FastCharge_000006_CH43_structure, FastCharge_000006_CH48_structure, FastCharge_000006_CH8_structure"
+5_6C_19per_4_6C,8,1002.375,1039.0,"FastCharge_000015_CH12_structure, FastCharge_000015_CH14_structure, FastCharge_000015_CH20_structure, FastCharge_000015_CH22_structure, FastCharge_000015_CH28_structure, FastCharge_000015_CH36_structure, FastCharge_000015_CH44_structure, FastCharge_000015_CH4_structure"
+5_6C_36per_4_3C,8,931.75,891.5,"FastCharge_000012_CH13_structure, FastCharge_000012_CH15_structure, FastCharge_000012_CH21_structure, FastCharge_000012_CH23_structure, FastCharge_000012_CH29_structure, FastCharge_000012_CH37_structure, FastCharge_000012_CH45_structure, FastCharge_000012_CH5_structure"
+5C_67per_4C,7,1106.7142857142858,1010.0,"FastCharge_000002_CH10_structure, FastCharge_000002_CH18_structure, FastCharge_000002_CH2_structure, FastCharge_000002_CH34_structure, FastCharge_000002_CH42_structure, FastCharge_000002_CH47_structure, FastCharge_000002_CH7_structure"
+3_6C_80per_3_6C,6,1042.5,1119.5,"FastCharge_000004_CH1_structure, FastCharge_000004_CH2_structure, FastCharge_000004_CH3_structure, FastCharge_000045_CH1_structure, FastCharge_000045_CH2_structure, FastCharge_000045_CH3_structure"
+4C_80per_4C,4,787.0,855.5,"FastCharge_000026_CH5_structure, FastCharge_000026_CH6_structure, FastCharge_000063_CH5_structure, FastCharge_000063_CH6_structure"
+3_7C_31per_5_9C,3,660.6666666666666,667.0,"FastCharge_000001_CH16_structure, FastCharge_000001_CH30_structure, FastCharge_000001_CH38_structure"
+6C_60per_3C,3,745.6666666666666,747.0,"FastCharge_000019_CH29_structure, FastCharge_000019_CH30_structure, FastCharge_000036_CH48_structure"
+5_4C_40per_3_6C,2,967.0,967.0,"FastCharge_000028_CH19_structure, FastCharge_000028_CH20_structure"
+5_4C_50per_3C,2,847.5,847.5,"FastCharge_000013_CH13_structure, FastCharge_000013_CH14_structure"
+5_4C_50per_3_6C,2,899.5,899.5,"FastCharge_000037_CH21_structure, FastCharge_000037_CH22_structure"
+5_4C_60per_3C,2,800.5,800.5,"FastCharge_000051_CH15_structure, FastCharge_000051_CH16_structure"
+5_4C_60per_3_6C,2,860.5,860.5,"FastCharge_000014_CH23_structure, FastCharge_000014_CH24_structure"
+5_4C_80per_5_4C,2,547.5,547.5,"FastCharge_000044_CH11_structure, FastCharge_000044_CH12_structure"
+5_9C_15per_4_6C,2,868.0,868.0,"FastCharge_000007_CH24_structure, FastCharge_000007_CH39_structure"
+5_9C_60per_3_1C,2,867.5,867.5,"FastCharge_000050_CH32_structure, FastCharge_000050_CH40_structure"
+6C_30per_3_6C,2,953.0,953.0,"FastCharge_000046_CH31_structure, FastCharge_000046_CH32_structure"
+6C_40per_3C,2,936.5,936.5,"FastCharge_000066_CH25_structure, FastCharge_000066_CH26_structure"
+6C_40per_3_6C,2,857.0,857.0,"FastCharge_000065_CH33_structure, FastCharge_000065_CH34_structure"
+6C_50per_3C,2,889.5,889.5,"FastCharge_000039_CH27_structure, FastCharge_000039_CH28_structure"
+6C_50per_3_6C,2,793.5,793.5,"FastCharge_000057_CH35_structure, FastCharge_000057_CH36_structure"
+7C_30per_3_6C,2,723.5,723.5,"FastCharge_000003_CH39_structure, FastCharge_000003_CH40_structure"
+7C_40per_3C,2,677.0,677.0,"FastCharge_000023_CH37_structure, FastCharge_000023_CH38_structure"
+7C_40per_3_6C,2,622.0,622.0,"FastCharge_000067_CH41_structure, FastCharge_000067_CH42_structure"
+8C_15per_3_6C,2,1009.5,1009.5,"FastCharge_000048_CH43_structure, FastCharge_000048_CH44_structure"
+8C_25per_3_6C,2,677.5,677.5,"FastCharge_000058_CH45_structure, FastCharge_000058_CH46_structure"
+8C_35per_3_6C,2,608.5,608.5,"FastCharge_000008_CH47_structure, FastCharge_000008_CH48_structure"
+1C_4per_6C,1,328.0,328.0,FastCharge_000031_CH9_structure
+2C_10per_6C,1,172.0,172.0,FastCharge_000041_CH10_structure
+2C_2per_5C,1,466.0,466.0,FastCharge_000056_CH11_structure
+2C_7per_5_5C,1,363.0,363.0,FastCharge_000035_CH12_structure
+3_6C_22per_5_5C,1,473.0,473.0,FastCharge_000038_CH13_structure
+3_6C_2per_4_85C,1,509.0,509.0,FastCharge_000033_CH14_structure
+3_6C_30per_6C,1,547.0,547.0,FastCharge_000054_CH15_structure
+3_6C_9per_5C,1,598.0,598.0,FastCharge_000043_CH16_structure
+4C_13per_5C,1,507.0,507.0,FastCharge_000034_CH27_structure
+4C_31per_5.5C,1,493.0,493.0,FastCharge_000021_CH28_structure
+4C_40per_6C,1,522.0,522.0,FastCharge_000060_CH29_structure
+4C_4per_4_85C,1,511.0,511.0,FastCharge_000030_CH30_structure
+4_4C_24per_5C,1,527.0,527.0,FastCharge_000016_CH17_structure
+4_4C_47per_5_5C,1,525.0,525.0,FastCharge_000005_CH18_structure
+4_4C_55per_6C,1,491.0,491.0,FastCharge_000000_CH19_structure
+4_4C_80per_4_4C,1,1075.0,1075.0,FastCharge_000025_CH7_structure
+4_4C_8per_4_85C,1,533.0,533.0,FastCharge_000055_CH20_structure
+4_65C_19per_4_85C,1,522.0,522.0,FastCharge_000047_CH21_structure
+4_65C_44per_5C,1,542.0,542.0,FastCharge_000032_CH22_structure
+4_65C_69per_6C,1,564.0,564.0,FastCharge_000020_CH23_structure
+4_9C_27per_4_75C,1,497.0,497.0,FastCharge_000022_CH24_structure
+4_9C_61per_4_5C,1,543.0,543.0,FastCharge_000069_CH25_structure
+4_9C_69per_4_25C,1,524.0,524.0,FastCharge_000011_CH26_structure
+5_2C_10per_4_75C,1,509.0,509.0,FastCharge_000027_CH31_structure
+5_2C_37per_4_5C,1,521.0,521.0,FastCharge_000040_CH32_structure
+5_2C_50per_4_25C,1,546.0,546.0,FastCharge_000059_CH33_structure
+5_2C_58per_4C,1,548.0,548.0,FastCharge_000072_CH34_structure
+5_2C_66per_3_5C,1,528.0,528.0,FastCharge_000073_CH35_structure
+5_2C_71per_3C,1,488.0,488.0,FastCharge_000042_CH36_structure
+5_4C_70per_3C,1,789.0,789.0,FastCharge_000018_CH18_structure
+5_6C_25per_4_5C,1,562.0,562.0,FastCharge_000049_CH37_structure
+5_6C_38per_4_25C,1,504.0,504.0,FastCharge_000068_CH38_structure
+5_6C_47per_4C,1,489.0,489.0,FastCharge_000064_CH39_structure
+5_6C_58per_3_5C,1,482.0,482.0,FastCharge_000071_CH40_structure
+5_6C_5per_4_75C,1,532.0,532.0,FastCharge_000052_CH41_structure
+5_6C_65per_3C,1,454.0,454.0,FastCharge_000053_CH42_structure
+6C_20per_4_5C,1,494.0,494.0,FastCharge_000061_CH43_structure
+6C_31per_4_25C,1,489.0,489.0,FastCharge_000010_CH44_structure
+6C_40per_4C,1,481.0,481.0,FastCharge_000024_CH45_structure
+6C_4per_4_75C,1,516.0,516.0,FastCharge_000070_CH46_structure
+6C_52per_3_5C,1,451.0,451.0,FastCharge_000062_CH47_structure
