@@ -1,7 +1,7 @@
 {
   "deployment_version": "v2",
   "project_phase": "Phase 4 Final Deployment",
-  "created_at": "2026-04-24T15:12:15.151009",
+  "created_at": "2026-04-27T12:57:37.965736",
   "default_profile": "window100_high_accuracy",
   "profiles": [
     {
