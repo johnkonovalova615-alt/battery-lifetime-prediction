@@ -31,6 +31,8 @@ test.txt
 scratch/
 tmp/
 release_bundle/
+private_docs_local/
+项目文档/
 
 # Raw third-party data (do not redistribute by default)
 FastCharge (1)/

@@ -33,7 +33,7 @@ For practical use, a lifetime predictor should not only perform well under rando
 
 Here we develop and evaluate an early-cycle lithium-ion battery lifetime prediction framework designed around validation under distribution shift rather than around a single favourable validation score. The workflow converts raw cycling records into two complementary feature groups: macro-level descriptors summarizing early trends in capacity, energy efficiency, internal resistance, charge time and temperature, and local differential-capacity statistics summarizing early curve-shape changes. Candidate regressors include random forests, extremely randomized trees, gradient boosting, support-vector regression and ensemble combinations. The full validation chain is shown in Fig. 1.
 
-![Figure 1. Overview of the early-cycle lifetime prediction framework.](Scientific_Reports投稿材料/figures/Figure1_framework.png)
+![Figure 1. Overview of the early-cycle lifetime prediction framework.](figures/Figure1_framework.png)
 
 The main contribution of this study is not a new regressor architecture, but a progressively stricter validation design for early-cycle lifetime prediction. We first establish within-dataset performance on FastCharge cells, then restrict the feature space to descriptors that can be aligned between FastCharge and Severson-type data. We next test external transfer, early-window limits, leave-one-protocol-out extrapolation and protocol-by-window deployment settings. The final output is a two-profile deployment strategy: an 80-cycle balanced profile for earlier prediction and a 100-cycle high-accuracy profile for cases where more early cycling data are available. This structure allows the framework to be judged by whether it remains informative under dataset and protocol shifts rather than by a single best score.
 
@@ -49,7 +49,7 @@ The validation chain contains five levels: within-dataset cross-validation, publ
 
 Within the FastCharge dataset, the final feature-fusion model combined macro descriptors with local differential-capacity statistics. Under five-fold cross-validation, the best primary model was a voting ensemble using an eight-dimensional feature subset. It reached R2 = 0.8589 with a mean absolute percentage error (MAPE) of 10.21% (Table 1 and Fig. 3). Support-vector regression and bagging-based variants also performed strongly, while tree ensembles provided stable nonlinear baselines.
 
-![Figure 3. Performance across validation levels.](Scientific_Reports投稿材料/figures/Figure3_validation_performance.png)
+![Figure 3. Performance across validation levels.](figures/Figure3_validation_performance.png)
 
 An additional stratified upper-bound exploration reached R2 = 0.8964. This value is reported as an upper-bound reference rather than as the main result, because the conservative five-fold validation setting is more appropriate for the main manuscript claim. This distinction is important: the goal of the study is to establish robust performance under stricter settings, not to select the single most favourable validation number.
 
@@ -57,7 +57,7 @@ An additional stratified upper-bound exploration reached R2 = 0.8964. This value
 
 Cross-dataset evaluation requires features that can be constructed consistently across datasets. We therefore defined a public feature pool containing 15 descriptors, including capacity-change, charge/discharge trend, energy-efficiency, internal-resistance, temperature-variation and differential-capacity statistics. Feature-importance analysis on FastCharge identified U05_dq_min_100_10, M03_EE_slope and M07_EE_mean as the strongest public predictors (Fig. 2).
 
-![Figure 2. Feature design and public feature alignment.](Scientific_Reports投稿材料/figures/Figure2_feature_alignment.png)
+![Figure 2. Feature design and public feature alignment.](figures/Figure2_feature_alignment.png)
 
 Restricting the feature set to public descriptors did not substantially reduce source-domain accuracy. A phase-2 voting model using the top eight public features achieved R2(log10) = 0.8611 and MAPE = 10.17% under FastCharge five-fold validation (Table 1). This result was comparable to the full within-dataset primary result, indicating that the aligned public feature pool retained most of the predictive signal while enabling external transfer.
 
@@ -73,7 +73,7 @@ To determine how early a useful prediction can be made, windows ending at 5, 10,
 
 In the cross-dataset early-window experiment, the strongest bidirectional transfer result occurred at 80 cycles. ExtraTrees with a top-12 feature subset reached an average R2(log10) of 0.9008 and a minimum R2(log10) of 0.8994. The 100-cycle window produced the strongest one-way FastCharge-to-Severson transfer result, with R2(log10) = 0.9050, but its bidirectional average was slightly below the 80-cycle result. Within the present datasets, this pattern supports interpreting 80 cycles as a strong trade-off between earlier availability and transfer robustness.
 
-![Figure 4. Early-window and protocol-holdout performance.](Scientific_Reports投稿材料/figures/Figure4_early_window_protocol_holdout.png)
+![Figure 4. Early-window and protocol-holdout performance.](figures/Figure4_early_window_protocol_holdout.png)
 
 ### Leave-one-protocol-out validation provides evidence for protocol extrapolation
 
@@ -91,7 +91,7 @@ The improvement from 80 to 100 cycles was modest: R2(log10) increased by 0.0036 
 
 The final deployment profiles were evaluated with five random seeds: 7, 21, 42, 84 and 2024. The 80-cycle balanced profile achieved R2(log10) = 0.8286 +/- 0.0004 and MAPE = 11.72% +/- 0.06%. The 100-cycle high-accuracy profile achieved R2(log10) = 0.8327 +/- 0.0011 and MAPE = 11.45% +/- 0.03% (Table 2 and Fig. 5). The small standard deviations indicate limited seed sensitivity within this experimental setting.
 
-![Figure 5. Final deployment profiles and multi-seed stability.](Scientific_Reports投稿材料/figures/Figure5_deployment_stability.png)
+![Figure 5. Final deployment profiles and multi-seed stability.](figures/Figure5_deployment_stability.png)
 
 ## Discussion
 
