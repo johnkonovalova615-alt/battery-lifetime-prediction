@@ -9,7 +9,7 @@ from pathlib import Path
 
 
 BASE_DIR = Path(__file__).resolve().parents[1]
-SAMPLE_JSON = BASE_DIR / "FastCharge (1)" / "FastCharge_000000_CH19_structure.json"
+SAMPLE_JSON = BASE_DIR / "examples" / "sample_battery_input.json"
 
 
 class DeploymentRegressionTests(unittest.TestCase):

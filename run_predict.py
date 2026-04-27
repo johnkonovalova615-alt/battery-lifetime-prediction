@@ -5,9 +5,9 @@ run_predict.py
 
 示例:
   python run_predict.py --profiles
-  python run_predict.py --input "FastCharge (1)/FastCharge_000000_CH19_structure.json"
-  python run_predict.py --input "FastCharge (1)/FastCharge_000000_CH19_structure.json" --profile window80_balanced
-  python run_predict.py --batch "FastCharge (1)" --output results_phase4/batch_predictions_v2.csv
+  python run_predict.py --input "examples/sample_battery_input.json"
+  python run_predict.py --input "examples/sample_battery_input.json" --profile window80_balanced
+  python run_predict.py --batch "examples" --output results_phase4/batch_predictions_v2.csv
   python run_predict.py --csv results_phase2/features_fusion_phase2.csv --id FastCharge_000000_CH19_structure
 """
 

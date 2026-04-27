@@ -31,6 +31,7 @@ Core rebuilt results:
 - `run_predict.py`: command-line prediction entrypoint
 - `app.py`: Streamlit web demo
 - `run_strict_rebuild.py`: full-chain rebuild entrypoint
+- `examples/`: repository-contained minimal JSON input for smoke testing and demos
 - `model_artifacts/`: exported deployment models and manifest
 - `results_phase4/`: current generalization, protocol-holdout, and stability outputs
 - `tests/`: regression tests for deployment behavior
@@ -63,7 +64,7 @@ python run_predict.py --profiles
 Run a sample prediction:
 
 ```bash
-python run_predict.py --input "FastCharge (1)\FastCharge_000000_CH19_structure.json"
+python run_predict.py --input "examples\sample_battery_input.json"
 ```
 
 Start the web demo:
@@ -109,6 +110,7 @@ Expected local raw-data layout for full rebuild:
 
 The public release provides:
 
+- a repository-contained minimal JSON example under `examples/sample_battery_input.json`
 - rebuild instructions for processed feature tables
 - generated results and supplementary tables used in the manuscript
 - deployment-ready model artifacts and regression tests
